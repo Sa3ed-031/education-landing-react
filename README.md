@@ -86,4 +86,4 @@ npm run dev
 
 **Saeed Al-Haj Hussein** — Front-End Developer
 
-[Portfolio](https://sa3ed-031.github.io) · [GitHub](https://github.com/Sa3ed-031) · [Telegram](https://t.me/sa3ed_dev)
+[Portfolio](https://sa3ed-031.github.io) · [LinkedIn](https://www.linkedin.com/in/sa3ed-al-haj-hussein) · [GitHub](https://github.com/Sa3ed-031)
