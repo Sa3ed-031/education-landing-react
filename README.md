@@ -1,3 +1,5 @@
+[![Education Landing Page preview](public/og-image.png)](https://sa3ed-031.github.io/education-landing-react/)
+
 # Education Landing Page
 
 A responsive landing page for an educational institution, built from a Figma design with React and Tailwind CSS.
