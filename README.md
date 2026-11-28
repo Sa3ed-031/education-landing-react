@@ -31,8 +31,8 @@ The page was built section by section from the original Figma design, then refin
     <th>Final Result</th>
   </tr>
   <tr>
-    <td valign="top" width="50%"><img src="design/1-design.png" alt="Figma design" /></td>
-    <td valign="top" width="50%"><img src="design/5-final.png" alt="Final result" /></td>
+    <td valign="top" width="50%"><img src="design/1-design.jpg" alt="Figma design" /></td>
+    <td valign="top" width="50%"><img src="design/2-result.jpg" alt="Final result" /></td>
   </tr>
 </table>
 
@@ -40,7 +40,7 @@ The page was built section by section from the original Figma design, then refin
 
 The same layout after replacing the design's placeholder text with complete institute content.
 
-<img src="design/6-real-content.png" alt="Final page with real content" width="100%" />
+<img src="design/3-real-content.jpg" alt="Final page with real content" width="100%" />
 
 ## Features
 
