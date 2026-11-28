@@ -6,9 +6,16 @@ A responsive landing page for an educational institution, built from a Figma des
 
 ## Design vs Result
 
-| Figma Design                   | Final Result                  |
-| ------------------------------ | ----------------------------- |
-| ![Design](design/1-design.png) | ![Result](design/5-final.png) |
+<table>
+  <tr>
+    <th>Figma Design</th>
+    <th>Final Result</th>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><img src="design/1-design.png" alt="Figma design" /></td>
+    <td valign="top" width="50%"><img src="design/5-final.png" alt="Final result" /></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -24,5 +31,7 @@ React · Tailwind CSS v4 · Vite · AOS · Lucide Icons
 
 ## Run Locally
 
+```bash
 npm install
 npm run dev
+```
