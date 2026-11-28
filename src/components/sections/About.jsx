@@ -15,7 +15,7 @@ const About = () => {
 
         <img
           src={aboutImage}
-          alt="About us"
+          alt="About Al-Noor Training Institute"
           className="lg:max-w-sm md:max-w-md sm:max-w-sm w-full max-w-xs object-cover shadow-lg z-10"
         />
       </div>
@@ -27,14 +27,15 @@ const About = () => {
         <p className="sm:text-base text-sm text-gray-500">About Us</p>
 
         <h2 className="lg:text-5xl sm:text-4xl text-3xl leading-tight font-bold text-[#0A1A44]">
-          Our About Profile
+          Teaching Practical Skills Since 2012
         </h2>
 
         <p className="lg:text-base sm:text-base text-sm text-left leading-relaxed text-gray-600">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat.
+          Al-Noor Training Institute has helped learners build real-world skills
+          for more than 12 years. Our mission is to make quality education
+          accessible to everyone through practical courses in languages,
+          programming and professional development, led by experienced trainers
+          who care about every student's progress.
         </p>
 
         <button
@@ -42,7 +43,7 @@ const About = () => {
           data-aos="fade-up"
           data-aos-delay="200"
         >
-          Click Here
+          Learn More
         </button>
       </div>
     </section>

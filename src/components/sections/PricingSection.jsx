@@ -15,7 +15,7 @@ export default function PricingSection() {
           <div className="sm:max-w-sm sm:-top-6 sm:left-7 w-3/4 h-full max-w-xs absolute left-4 -top-4 bg-blue-600" />
           <img
             src={pricing}
-            alt="School Bus"
+            alt="Al-Noor Institute course packages"
             className="sm:max-w-sm w-full max-w-xs relative shadow-lg object-cover"
           />
         </div>
@@ -25,23 +25,25 @@ export default function PricingSection() {
           data-aos="fade-left"
         >
           <div className="flex flex-col">
-            <p className="sm:text-base text-sm text-gray-400">Pricelist</p>
+            <p className="sm:text-base text-sm text-gray-400">Course Fees</p>
             <h2 className="sm:text-4xl text-3xl font-bold text-gray-900">
-              Pricing Plan
+              Course Packages
             </h2>
           </div>
 
           <div className="lg:gap-4 flex flex-col gap-2">
             {[
               {
-                title: "Professional",
-                description: "",
-                price: "$199",
+                title: "Monthly Course",
+                description:
+                  "One course of your choice for 4 weeks: 12 live sessions, course materials, practice exercises and a certificate of completion.",
+                price: "$149/mo",
               },
               {
-                title: "Unlimited",
-                description: "",
-                price: "$999",
+                title: "Full Diploma",
+                description:
+                  "A complete 6-month learning path with all levels, a final project, one-on-one mentoring, career guidance and an accredited diploma.",
+                price: "$799",
               },
             ].map((plan, index) => (
               <div
@@ -59,9 +61,7 @@ export default function PricingSection() {
                   </span>
                 </div>
                 <p className="sm:text-base text-sm leading-relaxed text-blue-100">
-                  {
-                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-                  }
+                  {plan.description}
                 </p>
               </div>
             ))}

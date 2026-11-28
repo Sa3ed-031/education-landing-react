@@ -3,6 +3,29 @@ import { Clock, Phone, Gauge, RotateCcw } from "lucide-react";
 export default function WhyUs() {
   const icons = [RotateCcw, Clock, Gauge, Phone];
 
+  const reasons = [
+    {
+      title: "Expert Trainers",
+      description:
+        "Learn from certified trainers with years of teaching and industry experience in their fields.",
+    },
+    {
+      title: "Accredited Certificates",
+      description:
+        "Receive accredited certificates that strengthen your CV and are trusted by employers.",
+    },
+    {
+      title: "Small Classes",
+      description:
+        "With a maximum of 12 students per class, every learner gets personal attention and support.",
+    },
+    {
+      title: "Hands-On Projects",
+      description:
+        "Apply what you learn through real projects and exercises that build practical, job-ready skills.",
+    },
+  ];
+
   return (
     <section
       id="whyus"
@@ -11,9 +34,9 @@ export default function WhyUs() {
     >
       <div className="sm:gap-8 max-w-6xl flex flex-col gap-6 mx-auto">
         <div className="text-center flex flex-col gap-1" data-aos="fade-up">
-          <p className="sm:text-base text-sm text-gray-400">Our Service</p>
+          <p className="sm:text-base text-sm text-gray-400">Our Strengths</p>
           <h2 className="lg:text-5xl sm:text-4xl text-3xl font-extrabold text-gray-900">
-            Why Us
+            Why Choose Al-Noor
           </h2>
         </div>
 
@@ -32,11 +55,10 @@ export default function WhyUs() {
               </div>
               <div className="flex flex-col gap-1">
                 <h3 className="sm:text-xl text-lg font-semibold text-gray-900">
-                  Vision School
+                  {reasons[index].title}
                 </h3>
                 <p className="sm:text-base text-sm leading-relaxed text-gray-500">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor ut labore et dolore magna aliqua.
+                  {reasons[index].description}
                 </p>
               </div>
             </div>

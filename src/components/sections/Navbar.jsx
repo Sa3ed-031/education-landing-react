@@ -6,7 +6,7 @@ import Logo from "../ui/Logo";
 const navItems = [
   { name: "Home", link: "#home" },
   { name: "About", link: "#about" },
-  { name: "Education", link: "#education" },
+  { name: "Courses", link: "#courses" },
   { name: "Pricing", link: "#pricing" },
   { name: "Services", link: "#services" },
   { name: "Why Us", link: "#whyus" },
@@ -68,7 +68,7 @@ const Navbar = () => {
                   : "hover:bg-blue-700 text-white bg-blue-600"
               }`}
             >
-              Get Started
+              Enroll Now
             </button>
           </div>
 
@@ -87,13 +87,13 @@ const Navbar = () => {
                 key={item.name}
                 href={item.link}
                 onClick={() => setIsMenuOpen(false)}
-                className="px-4 py-3 hover:bg-white/10 text-white/80"
+                className="px-3 py-2 hover:bg-white/10 text-white/80"
               >
                 {item.name}
               </a>
             ))}
-            <button className="font-semibold px-4 py-3 self-start rounded-lg text-black bg-white">
-              Get Started
+            <button className="font-semibold px-3 py-2 self-start rounded-lg text-black bg-white">
+              Enroll Now
             </button>
           </div>
         )}

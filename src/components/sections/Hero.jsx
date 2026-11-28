@@ -20,13 +20,13 @@ const Hero = () => {
           className="md:text-6xl sm:text-5xl text-3xl font-bold leading-tight text-white"
           data-aos="fade-up"
         >
-          Build Your Digital
+          Learn Skills That
           <span
             className="block text-blue-400"
             data-aos="fade-up"
             data-aos-delay="200"
           >
-            Future With Us
+            Shape Your Future
           </span>
         </h1>
 
@@ -35,8 +35,9 @@ const Hero = () => {
           data-aos="fade-up"
           data-aos-delay="300"
         >
-          We create innovative technology solutions that transform businesses
-          and drive exponential growth in the digital era.
+          Join certified courses in languages, programming and professional
+          skills, taught by expert trainers who help you learn with confidence
+          and put your knowledge to work.
         </p>
 
         <div
@@ -45,11 +46,11 @@ const Hero = () => {
           data-aos-delay="400"
         >
           <button className="max-md:w-[stretch] sm:px-8 sm:py-4 px-6 py-3 font-semibold flex items-center justify-center gap-2 rounded-xl transition-all duration-300 group hover:opacity-90 bg-blue-600 text-white">
-            Start Free Trial
+            Explore Courses
             <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
           </button>
           <button className="max-md:w-[stretch] sm:px-8 sm:py-4 px-6 py-3 font-semibold backdrop-blur-sm border rounded-xl transition-all duration-300 hover:bg-white/20 border-white/20 text-white bg-white/10">
-            Book a Demo
+            Book a Free Session
           </button>
         </div>
 
@@ -60,20 +61,20 @@ const Hero = () => {
         >
           {[
             {
-              num: "10K+",
-              title: "Users",
+              num: "3,000+",
+              title: "Students",
             },
             {
-              num: "99.9%",
-              title: "Uptime",
+              num: "40+",
+              title: "Trainers",
             },
             {
-              num: "24/7",
-              title: "Support",
+              num: "60+",
+              title: "Courses",
             },
             {
-              num: "50+",
-              title: "Countries",
+              num: "95%",
+              title: "Success Rate",
             },
           ].map((item) => (
             <div

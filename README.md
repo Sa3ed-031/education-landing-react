@@ -4,9 +4,9 @@
   <img src="public/og-image.png" alt="Education Landing Page preview" width="100%" />
 </a>
 
-# Education Landing Page
+# Al-Noor Training Institute — Landing Page
 
-A responsive landing page for an educational institution, built from a Figma design with React and Tailwind CSS.
+A responsive landing page for a fictional training institute offering courses in languages, programming and professional skills. Built from a Figma design with React and Tailwind CSS, then filled with realistic content.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
@@ -36,6 +36,12 @@ The page was built section by section from the original Figma design, then refin
   </tr>
 </table>
 
+### With Real Content
+
+The same layout after replacing the design's placeholder text with complete institute content.
+
+<img src="design/6-real-content.png" alt="Final page with real content" width="100%" />
+
 ## Features
 
 - **Close to the design:** spacing, typography and layout follow the original Figma file.
@@ -44,10 +50,11 @@ The page was built section by section from the original Figma design, then refin
 - **Scroll animations:** sections fade in as you scroll, using AOS.
 - **Smooth anchor navigation:** links scroll smoothly and stop below the fixed navbar instead of hiding content under it.
 - **Social sharing ready:** Open Graph tags and a custom preview image for links shared on WhatsApp, Telegram, Facebook and LinkedIn.
+- **Realistic content:** the design's placeholder text was replaced with complete institute content (courses, packages, services and contact details), so the page is ready to present to a real client.
 
 ## Sections
 
-Hero · About · Education · Pricing · Services · Why Us · Footer
+Hero · About · Courses · Pricing · Services · Why Us · Footer
 
 ## Tech Stack
 
@@ -63,11 +70,13 @@ Hero · About · Education · Pricing · Services · Why Us · Footer
 ## Project Structure
 
 ```
+design/                  # Figma design, development steps and the final page with real content
+public/                  # favicon, apple touch icon and Open Graph preview image
 src/
-├── assets/              # images
+├── assets/              # section images
 ├── components/
-│   ├── sections/        # Hero, About, Education, Pricing, Services, WhyUs, Footer
-│   └── ui/              # Navbar, Logo, ScrollToTopButton
+│   ├── sections/        # Navbar, Hero, About, Courses, Pricing, Services, WhyUs, Footer
+│   └── ui/              # Logo, ScrollToTopButton, LoadingSpinner
 ├── App.jsx
 ├── index.css
 └── main.jsx
