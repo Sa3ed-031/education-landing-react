@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://sa3ed-031.github.io/education-landing-react/">
-  <img src="public/og-image.png" alt="Education Landing Page preview" width="100%" />
+  <img src="public/og-image.png" alt="Al-Noor Training Institute preview" width="100%" />
 </a>
 
 # Al-Noor Training Institute — Landing Page
@@ -70,7 +70,7 @@ Hero · About · Courses · Pricing · Services · Why Us · Footer
 ## Project Structure
 
 ```
-design/                  # Figma design, development steps and the final page with real content
+design/                  # Figma design, final result and the page with real content
 public/                  # favicon, apple touch icon and Open Graph preview image
 src/
 ├── assets/              # section images
